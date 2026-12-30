@@ -97,7 +97,7 @@ func TestIncrementalE2E(t *testing.T) {
 
 	// pushes the pulled tomcat:10.1 to the registry under the
 	// tag specified in the environment variable.
-	dst := fmt.Sprintf("%s/e2e:%s", addr, tag)
+	dst := fmt.Sprintf("%s:%s", addr, tag)
 	err = inc.Push(ctx, tmpf.Name(), dst)
 	assert.NoError(t, err, "unable to push whole image")
 
